@@ -1,4 +1,10 @@
-/** Add your relevant code here for the issue to reproduce */
+import { SomeClientComponent } from '@/components/some-client-component';
+
 export default function Home() {
-  return null;
+  return (
+    <div>
+      <SomeClientComponent />
+      <a href="/_example">Example</a>
+    </div>
+  );
 }
